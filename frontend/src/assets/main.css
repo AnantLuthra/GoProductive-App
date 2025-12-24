@@ -1,0 +1,29 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300&family=Salsa&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@800&display=swap');
+@import "tailwindcss";
+
+:root {
+    --bg-color1: rgb(1, 137, 1);
+    --bg-color2: rgb(2, 91, 2);
+    --bg-color3: rgb(236, 255, 223);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Salsa', cursive;
+}
+
+
+main {
+    min-height: 70vh;
+    font-family: 'Salsa', cursive;
+}
+
+.all-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15vw;
+}
